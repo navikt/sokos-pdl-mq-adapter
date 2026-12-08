@@ -55,7 +55,7 @@ dependencies {
     implementation("org.apache.kafka:kafka-clients:$kafkaClientsVersion")
     implementation("org.apache.avro:avro:$avroVersion")
     implementation("io.confluent:kafka-avro-serializer:$kafkaAvroSerializerVersion")
-    implementation("at.yawk.lz4:lz4-java:1.14.1")
+    implementation("at.yawk.lz4:lz4-java:1.15.0")
 
     // IBM MQ
     implementation("com.ibm.mq:com.ibm.mq.jakarta.client:$ibmmqVersion")
