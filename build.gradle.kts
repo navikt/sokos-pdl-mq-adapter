@@ -28,7 +28,7 @@ val kafkaClientsVersion = "8.1.1-ce"
 val avroVersion = "1.12.2"
 val kafkaAvroSerializerVersion = "8.1.1"
 val ibmmqVersion = "10.0.1.0"
-val mockkVersion = "1.14.12"
+val mockkVersion = "1.14.13"
 val kotlinVersion = "2.3.10"
 val kotestVersion = "6.2.7"
 
@@ -55,7 +55,7 @@ dependencies {
     implementation("org.apache.kafka:kafka-clients:$kafkaClientsVersion")
     implementation("org.apache.avro:avro:$avroVersion")
     implementation("io.confluent:kafka-avro-serializer:$kafkaAvroSerializerVersion")
-    implementation("at.yawk.lz4:lz4-java:1.14.1")
+    implementation("at.yawk.lz4:lz4-java:1.15.0")
 
     // IBM MQ
     implementation("com.ibm.mq:com.ibm.mq.jakarta.client:$ibmmqVersion")
@@ -66,7 +66,7 @@ dependencies {
     testImplementation("io.kotest:kotest-runner-junit5:$kotestVersion")
 
     // Sårbarheter
-    implementation(platform("io.netty:netty-bom:4.2.21.Final")) {
+    implementation(platform("io.netty:netty-bom:4.2.22.Final")) {
         because("Align Netty modules on a patched release")
     }
 
@@ -86,7 +86,7 @@ dependencies {
         implementation("com.fasterxml.jackson.core:jackson-databind:2.23.0") {
             because("Multiple versions of jackson-databind has vulnerable dependencies. Affected version >= 2.22.0, < 2.22.2")
         }
-        implementation("org.apache.httpcomponents.client5:httpclient5:5.6.5") {
+        implementation("org.apache.httpcomponents.client5:httpclient5:5.6.6") {
             because("Multiple versions of httpclient5 has vulnerable dependencies. Affected version >= 5.0-alpha1, < 5.6.3")
         }
     }
